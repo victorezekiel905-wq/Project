@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VerifyPro - Enterprise-grade verification and authenticity platform for CVs, certificates, identity documents, and creative works. Built for trust.">
+    <title>VerifyPro - Digital Trust & Verification Platform</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-shield-check"></i>
+                <span>VerifyPro</span>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="how-it-works.html" class="nav-link">How It Works</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="ownership.html" class="nav-link">Ownership Protection</a>
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link">Solutions <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="employers.html">For Employers</a>
+                        <a href="creators.html">For Creators</a>
+                        <a href="enterprises.html">For Enterprises</a>
+                    </div>
+                </div>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="api.html" class="nav-link">API</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn btn-outline">Sign In</button>
+                <button class="btn btn-primary">Get Started</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-check-circle"></i>
+                    Trusted by 10,000+ Organizations Worldwide
+                </div>
+                <h1 class="hero-title">
+                    Prove Authenticity.<br>
+                    <span class="gradient-text">Build Trust.</span>
+                </h1>
+                <p class="hero-description">
+                    Enterprise-grade verification platform for CVs, certificates, identity documents, and creative works. 
+                    Digital proof that stands up to scrutiny.
+                </p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary btn-lg">
+                        Start Verification <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-outline btn-lg">
+                        <i class="fas fa-play"></i> Watch Demo
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">10M+</div>
+                        <div class="stat-label">Verifications Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">99.9%</div>
+                        <div class="stat-label">Accuracy Rate</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">Countries Served</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <img src="images/hero-office.jpg" alt="Professional verification platform" class="hero-image">
+                    <div class="hero-card floating">
+                        <div class="card-icon verified">
+                            <i class="fas fa-check-double"></i>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-title">Verification Complete</div>
+                            <div class="card-subtitle">99.9% Match Confidence</div>
+                        </div>
+                    </div>
+                    <div class="hero-card floating-delayed">
+                        <div class="card-icon warning">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-title">Blockchain Secured</div>
+                            <div class="card-subtitle">Immutable Record</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="trust-section">
+        <div class="container">
+            <p class="trust-label">Trusted by leading organizations</p>
+            <div class="trust-logos">
+                <div class="trust-logo">Fortune 500</div>
+                <div class="trust-logo">Government Agencies</div>
+                <div class="trust-logo">Universities</div>
+                <div class="trust-logo">Healthcare</div>
+                <div class="trust-logo">Financial Services</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Comprehensive Verification</span>
+                <h2 class="section-title">Verify Everything.<br>Trust Nothing Without Proof.</h2>
+                <p class="section-description">
+                    Our AI-powered platform provides enterprise-grade verification across multiple domains,
+                    ensuring authenticity at every level.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3 class="feature-title">CV & Resume Verification</h3>
+                    <p class="feature-description">
+                        Verify employment history, education credentials, and professional qualifications in real-time. 
+                        Detect discrepancies and fraudulent claims instantly.
+                    </p>
+                    <a href="services.html#cv-verification" class="feature-link">
+                        Learn more <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="feature-card featured">
+                    <div class="feature-badge">Most Popular</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="feature-title">Certificate Authentication</h3>
+                    <p class="feature-description">
+                        Validate academic degrees, professional certifications, and training credentials against 
+                        authoritative databases. Legal-grade proof of authenticity.
+                    </p>
+                    <a href="services.html#certificate-verification" class="feature-link">
+                        Learn more <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="feature-title">Identity & KYC Verification</h3>
+                    <p class="feature-description">
+                        Multi-layer identity verification with document authentication, biometric matching, 
+                        and liveness detection. Compliance-ready for global regulations.
+                    </p>
+                    <a href="services.html#identity-verification" class="feature-link">
+                        Learn more <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3 class="feature-title">Image & Face Verification</h3>
+                    <p class="feature-description">
+                        Detect deepfakes, AI-generated images, and manipulated photos. Verify face authenticity 
+                        and cross-reference against identity documents.
+                    </p>
+                    <a href="services.html#image-verification" class="feature-link">
+                        Learn more <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">Social Media Verification</h3>
+                    <p class="feature-description">
+                        Analyze online presence, verify profile authenticity, and detect fake accounts. 
+                        Cross-platform consistency checking and reputation analysis.
+                    </p>
+                    <a href="services.html#social-verification" class="feature-link">
+                        Learn more <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="feature-title">Original Ownership Protection</h3>
+                    <p class="feature-description">
+                        Protect creative works with blockchain-backed proof of ownership. Timestamped verification 
+                        for art, music, writing, design, and code.
+                    </p>
+                    <a href="ownership.html" class="feature-link">
+                        Learn more <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-section">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-badge">Simple Process</span>
+                <h2 class="section-title">Verification in Three Steps</h2>
+                <p class="section-description">
+                    Our streamlined process makes enterprise-grade verification accessible to everyone
+                </p>
+            </div>
+
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-upload"></i>
+                    </div>
+                    <h3 class="step-title">Submit Documents</h3>
+                    <p class="step-description">
+                        Upload your documents, credentials, or creative works through our secure platform. 
+                        Multiple file formats supported with 256-bit encryption.
+                    </p>
+                </div>
+
+                <div class="step-connector">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="step-title">AI Analysis</h3>
+                    <p class="step-description">
+                        Our AI engine analyzes authenticity across multiple data points, cross-referencing 
+                        with authoritative sources and blockchain records.
+                    </p>
+                </div>
+
+                <div class="step-connector">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="step-title">Receive Proof</h3>
+                    <p class="step-description">
+                        Get legally-binding verification certificates with QR codes for instant validation. 
+                        Shareable, tamper-proof, and blockchain-secured.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cta-container">
+                <button class="btn btn-primary btn-lg">
+                    Start Your First Verification <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="use-cases-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Built For Everyone</span>
+                <h2 class="section-title">Trusted Across Industries</h2>
+            </div>
+
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="use-case-title">Employers & Recruiters</h3>
+                    <p class="use-case-description">
+                        Verify candidates before hiring. Eliminate resume fraud and reduce hiring risks. 
+                        Integrate with your ATS for seamless verification workflows.
+                    </p>
+                    <a href="employers.html" class="btn btn-outline">Explore Solutions</a>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="use-case-title">Creators & Artists</h3>
+                    <p class="use-case-description">
+                        Protect your original work with timestamped proof of creation. Prove ownership 
+                        in legal disputes. Monetize with verified authenticity.
+                    </p>
+                    <a href="creators.html" class="btn btn-outline">Protect Your Work</a>
+                </div>
+
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="use-case-title">Enterprises & Institutions</h3>
+                    <p class="use-case-description">
+                        Scalable verification for thousands of employees, contractors, and partners. 
+                        Compliance-ready with global KYC/AML standards.
+                    </p>
+                    <a href="enterprises.html" class="btn btn-outline">Enterprise Solutions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="tech-section">
+        <div class="container">
+            <div class="tech-content">
+                <div class="tech-image">
+                    <img src="images/blockchain-abstract.jpg" alt="Blockchain technology" />
+                </div>
+                <div class="tech-text">
+                    <span class="section-badge">Powered by Advanced Technology</span>
+                    <h2 class="section-title">Blockchain-Backed. AI-Powered. Legally Binding.</h2>
+                    <p class="tech-description">
+                        Our verification platform combines cutting-edge artificial intelligence with 
+                        blockchain technology to create immutable, legally-recognized proof of authenticity.
+                    </p>
+                    <ul class="tech-features">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Blockchain Immutability</strong>
+                                <p>Every verification is recorded on-chain with cryptographic proof</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>AI-Powered Analysis</strong>
+                                <p>Machine learning models trained on millions of verified documents</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Real-Time Verification</strong>
+                                <p>Instant results with 99.9% accuracy across all verification types</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong>Global Compliance</strong>
+                                <p>Meets GDPR, CCPA, SOC 2, and ISO 27001 standards</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <a href="api.html" class="btn btn-primary">
+                        View API Documentation <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Establish Digital Trust?</h2>
+                <p class="cta-description">
+                    Join thousands of organizations using VerifyPro to verify authenticity and build trust
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-white btn-lg">
+                        Start Free Trial <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-outline-white btn-lg">
+                        Talk to Sales
+                    </button>
+                </div>
+                <p class="cta-note">No credit card required • 14-day free trial • Cancel anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="fas fa-shield-check"></i>
+                        <span>VerifyPro</span>
+                    </div>
+                    <p class="footer-description">
+                        Enterprise-grade verification platform building digital trust through 
+                        AI-powered authentication and blockchain technology.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Product</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Verification Services</a></li>
+                        <li><a href="ownership.html">Ownership Protection</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="api.html">API Documentation</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="employers.html">For Employers</a></li>
+                        <li><a href="creators.html">For Creators</a></li>
+                        <li><a href="enterprises.html">For Enterprises</a></li>
+                        <li><a href="#">For Governments</a></li>
+                        <li><a href="#">For Education</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Compliance</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 VerifyPro. All rights reserved.</p>
+                <div class="footer-badges">
+                    <span class="badge">SOC 2 Certified</span>
+                    <span class="badge">ISO 27001</span>
+                    <span class="badge">GDPR Compliant</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VerifyPro API Documentation - RESTful API for enterprise verification integration.">
+    <title>API Documentation - VerifyPro</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-shield-check"></i>
+                <span>VerifyPro</span>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="how-it-works.html" class="nav-link">How It Works</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="ownership.html" class="nav-link">Ownership Protection</a>
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link">Solutions <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="employers.html">For Employers</a>
+                        <a href="creators.html">For Creators</a>
+                        <a href="enterprises.html">For Enterprises</a>
+                    </div>
+                </div>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="api.html" class="nav-link active">API</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn btn-outline">Sign In</button>
+                <button class="btn btn-primary">Get API Key</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="section-badge">Developer Documentation</span>
+                <h1 class="page-title">VerifyPro API</h1>
+                <p class="page-description">
+                    RESTful API for enterprise verification integration. Build trust into your applications 
+                    with our powerful, scalable verification endpoints.
+                </p>
+                <div style="margin-top: 2rem; display: flex; justify-content: center; gap: 1rem;">
+                    <button class="btn btn-primary">Get API Key</button>
+                    <button class="btn btn-outline">View Documentation</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Overview -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header centered">
+                <h2 class="section-title">Quick Start</h2>
+                <p class="section-description">
+                    Get started with VerifyPro API in minutes
+                </p>
+            </div>
+
+            <div style="max-width: 800px; margin: 3rem auto; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-xl); padding: 2rem;">
+                <h3 style="margin-bottom: 1rem;">1. Get Your API Key</h3>
+                <pre style="background: var(--bg-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto; font-family: monospace;"><code>curl https://api.verifypro.com/v1/auth/key \
+  -X POST \
+  -u 'your_email@example.com:your_password'</code></pre>
+
+                <h3 style="margin: 2rem 0 1rem;">2. Make Your First Request</h3>
+                <pre style="background: var(--bg-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto; font-family: monospace;"><code>curl https://api.verifypro.com/v1/verify/document \
+  -X POST \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "type": "cv",
+    "document_url": "https://example.com/cv.pdf"
+  }'</code></pre>
+
+                <h3 style="margin: 2rem 0 1rem;">3. Receive Verification Result</h3>
+                <pre style="background: var(--bg-primary); padding: 1rem; border-radius: var(--radius-md); overflow-x: auto; font-family: monospace;"><code>{
+  "verification_id": "vrf_1234567890",
+  "status": "verified",
+  "confidence": 0.999,
+  "timestamp": "2024-12-23T10:30:00Z",
+  "blockchain_hash": "0xabc123...",
+  "certificate_url": "https://verify.pro/cert/..."
+}</code></pre>
+            </div>
+
+            <!-- Endpoints Grid -->
+            <div class="section-header centered" style="margin-top: 6rem;">
+                <h2 class="section-title">API Endpoints</h2>
+            </div>
+
+            <div class="features-grid" style="margin-top: 3rem;">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3 class="feature-title">POST /v1/verify/document</h3>
+                    <p class="feature-description">
+                        Verify any document including CVs, resumes, certificates, and credentials.
+                    </p>
+                    <code style="display: block; padding: 0.5rem; background: var(--bg-secondary); border-radius: var(--radius-md); font-size: 0.875rem; margin-top: 1rem;">
+                        Rate Limit: 100/hour
+                    </code>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3 class="feature-title">POST /v1/verify/identity</h3>
+                    <p class="feature-description">
+                        Perform KYC verification with biometric matching and liveness detection.
+                    </p>
+                    <code style="display: block; padding: 0.5rem; background: var(--bg-secondary); border-radius: var(--radius-md); font-size: 0.875rem; margin-top: 1rem;">
+                        Rate Limit: 50/hour
+                    </code>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3 class="feature-title">POST /v1/verify/image</h3>
+                    <p class="feature-description">
+                        Detect deepfakes, AI-generated images, and verify photo authenticity.
+                    </p>
+                    <code style="display: block; padding: 0.5rem; background: var(--bg-secondary); border-radius: var(--radius-md); font-size: 0.875rem; margin-top: 1rem;">
+                        Rate Limit: 100/hour
+                    </code>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="feature-title">POST /v1/protect/ownership</h3>
+                    <p class="feature-description">
+                        Create blockchain-backed proof of ownership for creative works.
+                    </p>
+                    <code style="display: block; padding: 0.5rem; background: var(--bg-secondary); border-radius: var(--radius-md); font-size: 0.875rem; margin-top: 1rem;">
+                        Rate Limit: 200/hour
+                    </code>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="feature-title">GET /v1/verification/:id</h3>
+                    <p class="feature-description">
+                        Retrieve verification status and results by verification ID.
+                    </p>
+                    <code style="display: block; padding: 0.5rem; background: var(--bg-secondary); border-radius: var(--radius-md); font-size: 0.875rem; margin-top: 1rem;">
+                        Rate Limit: 1000/hour
+                    </code>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-webhook"></i>
+                    </div>
+                    <h3 class="feature-title">POST /v1/webhooks</h3>
+                    <p class="feature-description">
+                        Configure webhooks to receive real-time verification updates.
+                    </p>
+                    <code style="display: block; padding: 0.5rem; background: var(--bg-secondary); border-radius: var(--radius-md); font-size: 0.875rem; margin-top: 1rem;">
+                        Rate Limit: 10/hour
+                    </code>
+                </div>
+            </div>
+
+            <!-- SDK Section -->
+            <div class="section-header centered" style="margin-top: 6rem;">
+                <span class="section-badge">Official SDKs</span>
+                <h2 class="section-title">Client Libraries</h2>
+                <p class="section-description">
+                    Use our official SDKs to integrate VerifyPro in your preferred language
+                </p>
+            </div>
+
+            <div class="tech-grid" style="margin-top: 3rem;">
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h3>Node.js</h3>
+                    <code style="display: block; margin-top: 1rem;">npm install verifypro</code>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <code style="display: block; margin-top: 1rem;">pip install verifypro</code>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-php"></i>
+                    </div>
+                    <h3>PHP</h3>
+                    <code style="display: block; margin-top: 1rem;">composer require verifypro/sdk</code>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3>Java</h3>
+                    <code style="display: block; margin-top: 1rem;">implementation 'com.verifypro:sdk'</code>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-ruby"></i>
+                    </div>
+                    <h3>Ruby</h3>
+                    <code style="display: block; margin-top: 1rem;">gem install verifypro</code>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <i class="fab fa-golang"></i>
+                    </div>
+                    <h3>Go</h3>
+                    <code style="display: block; margin-top: 1rem;">go get github.com/verifypro/sdk</code>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Integrate?</h2>
+                <p class="cta-description">
+                    Get your API key and start verifying in minutes
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-white btn-lg">
+                        Get API Key <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-outline-white btn-lg">
+                        View Full Docs
+                    </button>
+                </div>
+                <p class="cta-note">Free tier available • 1,000 API calls included</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="fas fa-shield-check"></i>
+                        <span>VerifyPro</span>
+                    </div>
+                    <p class="footer-description">
+                        Enterprise-grade verification platform building digital trust through 
+                        AI-powered authentication and blockchain technology.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Product</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Verification Services</a></li>
+                        <li><a href="ownership.html">Ownership Protection</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="api.html">API Documentation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="employers.html">For Employers</a></li>
+                        <li><a href="creators.html">For Creators</a></li>
+                        <li><a href="enterprises.html">For Enterprises</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 VerifyPro. All rights reserved.</p>
+                <div class="footer-badges">
+                    <span class="badge">SOC 2 Certified</span>
+                    <span class="badge">ISO 27001</span>
+                    <span class="badge">GDPR Compliant</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
